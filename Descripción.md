@@ -1,5 +1,50 @@
 Este sistema tiene como finalidad proporcionar al cliente un programa el cual ayude al registro de las libretas de direcciones
 
+# Estado del sistema
+El sistema actual funciona correctamente, lo único que se podría considerar como defecto es que al momento que se emplea el JFileChooser la ventana se pone atrás de la pestaña principal, sin embargo la entrada funciona correctamente solo seria localizarlo.
+
+A continuación expondré el funcionamiento del sistema mediante capturas:
+Ejecutar método para añadir contactos desde archivo
+
+![image](https://github.com/sebatihm/Hernandez_LibretaDirecciones/assets/163715872/65744ec9-af92-4dc9-b4a2-79fa42c5d413)
+![image](https://github.com/sebatihm/Hernandez_LibretaDirecciones/assets/163715872/61ff5508-a946-46dc-a895-e1c8d62516ca)
+
+Se cancelo la pestaña de JFileChooser
+
+![image](https://github.com/sebatihm/Hernandez_LibretaDirecciones/assets/163715872/9a3243c2-c16a-4a9c-b4f3-7eaf2c215b15)
+
+Elección de archivo
+
+![image](https://github.com/sebatihm/Hernandez_LibretaDirecciones/assets/163715872/90485a8f-a93b-42c4-b1da-1bdfe25b0049)
+
+Comprobación del contacto leído
+
+![image](https://github.com/sebatihm/Hernandez_LibretaDirecciones/assets/163715872/da1a37cd-9aa3-4db1-aaac-2f57b2e804fd)
+
+Añadir contacto
+
+![image](https://github.com/sebatihm/Hernandez_LibretaDirecciones/assets/163715872/8dd434dd-6a26-4627-bec1-c8d2ecc8ff95)
+
+Comprobación
+
+![image](https://github.com/sebatihm/Hernandez_LibretaDirecciones/assets/163715872/1e1ac19a-f1e6-4ca3-b542-9c784fcbdd85)
+
+Búsqueda con inicio apellido "hernan"
+
+![image](https://github.com/sebatihm/Hernandez_LibretaDirecciones/assets/163715872/3981d399-8ad1-46b8-ad9a-47029b9308ba)
+
+Eliminar contacto con apellido "Rueda"
+
+![image](https://github.com/sebatihm/Hernandez_LibretaDirecciones/assets/163715872/76cc8386-da38-4752-9660-88c655eb95fb)
+
+Comprobación
+
+![image](https://github.com/sebatihm/Hernandez_LibretaDirecciones/assets/163715872/a8fe496a-18e6-4c9d-8e08-31b78551b4c9)
+
+Salida del programa
+
+![image](https://github.com/sebatihm/Hernandez_LibretaDirecciones/assets/163715872/d9109da8-6e20-44be-90b8-b4ab5348481c)
+
 
 # Lista de clases
 El sistema se compone de dos paquetes los cuales son address y address.data en los cuales se encuentras diversas clases.
