@@ -41,7 +41,14 @@ Esta clase administra una libreta de direcciones (addressBook) que contiene cont
 
 * add(AddressEntry contact): Agrega un nuevo contacto a la libreta de direcciones antes de agregarlo este comprueba si hay entradas duplicadas utilizando el método isSame de AddressEntry en caso de que el contacto no sea un duplicado se agrega el contacto, ordena la lista por apellido y luego por nombre antes de agregarla; en caso de que sea el mismo el sistema no lo añade a la lista.
 
+![image](https://github.com/sebatihm/Hernandez_LibretaDirecciones/assets/163715872/3b1f2639-d582-4c6a-8fa3-dd831ffc2ced)
+
+
 * delete(AddressEntry contactEntry): Elimina un contacto de la libreta de direcciones.
+
+![image](https://github.com/sebatihm/Hernandez_LibretaDirecciones/assets/163715872/9a0cbccb-6933-4dcb-be01-bb203fbcba5e)
+
+
 
 * addFromFile(File filename): Lee la información de contacto de un archivo el cual tenga terminación ".txt" y la agrega a la libreta de direcciones.
 El metodo espera que el archivo tenga un contacto por línea con ocho valores separados por comas:
@@ -55,9 +62,19 @@ El metodo espera que el archivo tenga un contacto por línea con ocho valores se
 * * Dirección de correo electrónico
 Maneja IOException si no se puede leer el archivo.
 
-*Search(String lastname): Busca contactos con un apellido que comienza con la cadena proporcionada (distingue mayúsculas y minúsculas) y devuelve un ArrayList de objetos AddressEntry que coinciden con los criterios de búsqueda.
+![image](https://github.com/sebatihm/Hernandez_LibretaDirecciones/assets/163715872/0a6b2dc0-400d-45a4-93c5-fffa048e0c51)
+
+
+
+* Search(String lastname): Busca contactos con un apellido que comienza con la cadena proporcionada (distingue mayúsculas y minúsculas) y devuelve un ArrayList de objetos AddressEntry que coinciden con los criterios de búsqueda.
+
+![image](https://github.com/sebatihm/Hernandez_LibretaDirecciones/assets/163715872/41ee9025-85a1-4018-a5c2-ed5e47ac058d)
+
 
 * show(): Muestra todos los contactos en la libreta de direcciones mediante el **ToString()** de la clase AddressEntry, si la libreta de direcciones está vacía, imprime un mensaje que lo indica.
+
+![image](https://github.com/sebatihm/Hernandez_LibretaDirecciones/assets/163715872/7ebb81b5-67f1-4f41-8e17-727e941b8c8c)
+
 
 ### address
 En el paquete address se encuentran las clases que se encargan de que el programa se ejecute correctamente y realize de manera correcta la entrada de datos.
