@@ -1,0 +1,1 @@
+Aquí adjunto la imagen del diagrama UML diseñado para la codificación de este método.
