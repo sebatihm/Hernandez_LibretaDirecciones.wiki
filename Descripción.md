@@ -153,7 +153,7 @@ Menu(AddressBook addressBook): Constructor que inicializa un menú con un objeto
 
 * add(): Solicita al usuario información de contacto (nombre, apellido, calle, ciudad, estado, código postal, número de teléfono, correo electrónico) y agrega una nueva entrada de AddressEntry al AddressBook. Atrapa cualquier excepción que pueda ocurrir durante este proceso.
 
-![image](https://github.com/sebatihm/Hernandez_LibretaDirecciones/assets/163715872/d933c42b-e3e6-4a28-b24e-25b26e8d691c)
+![image](https://github.com/sebatihm/Hernandez_LibretaDirecciones/assets/163715872/aeac11f5-b072-4ada-a07f-58fda8be6a4e)
 
 
 * remove(): Este metodo solicita al usuario el apellido del contacto que se eliminará busca contactos con ese apellido y los muestra, pide al usuario que seleccione el contacto específico para eliminar (introduciendo un número entero correspondiente a la posición en los resultados de la búsqueda) y finalmente elimina el contacto elegido del AddressBook.
