@@ -8,7 +8,7 @@ Esto con el fin de exponer varios aspectos del codigo
 * A) Descripcion
 * * A.1) Estado del sistema
 * * A.2) Lista de clases
-* B) URL de JavaDoc
+* B) [URL de javaDoc](https://github.com/sebatihm/Hernandez_LibretaDirecciones/wiki/JavaDoc) 
 * C) UML/Diseño
 * D) Capturas de pantalla del sistema
 * * D.1) Evidencia 1
