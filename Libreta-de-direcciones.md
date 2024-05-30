@@ -15,4 +15,4 @@ Esto con el fin de exponer varios aspectos del codigo
 * * [D.2) Evidencia 2](https://github.com/sebatihm/Hernandez_LibretaDirecciones/wiki/Capturas-de-pantalla-del-sistema#evidencia-2)
 * * [D.3) Evidencia 3](https://github.com/sebatihm/Hernandez_LibretaDirecciones/wiki/Capturas-de-pantalla-del-sistema#evidencia-3)
 * * [D.4) Evidencia 4](https://github.com/sebatihm/Hernandez_LibretaDirecciones/wiki/Capturas-de-pantalla-del-sistema#evidencia-4)
-* E) Historial de commits
+* [E) Historial de commits](https://github.com/sebatihm/Hernandez_LibretaDirecciones/wiki/Historial-de-commits)
