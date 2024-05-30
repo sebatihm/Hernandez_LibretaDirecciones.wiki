@@ -11,7 +11,8 @@ Esto con el fin de exponer varios aspectos del codigo
 * [B) URL de javaDoc](https://github.com/sebatihm/Hernandez_LibretaDirecciones/wiki/JavaDoc) 
 * [C) UML/Diseño](https://github.com/sebatihm/Hernandez_LibretaDirecciones/wiki/UML-Dise%C3%B1o)
 * [D) Capturas de pantalla del sistema](https://github.com/sebatihm/Hernandez_LibretaDirecciones/wiki/Capturas-de-pantalla-del-sistema)
-* * D.1) Evidencia 1
-* * D.2) Evidencia 2
-* * D.3) Evidencia 3
+* * [D.1) Evidencia 1](https://github.com/sebatihm/Hernandez_LibretaDirecciones/wiki/Capturas-de-pantalla-del-sistema#evidencia-1)
+* * [D.2) Evidencia 2](https://github.com/sebatihm/Hernandez_LibretaDirecciones/wiki/Capturas-de-pantalla-del-sistema#evidencia-2)
+* * [D.3) Evidencia 3](https://github.com/sebatihm/Hernandez_LibretaDirecciones/wiki/Capturas-de-pantalla-del-sistema#evidencia-3)
+* * [D.4) Evidencia 4](https://github.com/sebatihm/Hernandez_LibretaDirecciones/wiki/Capturas-de-pantalla-del-sistema#evidencia-4)
 * E) Historial de commits
